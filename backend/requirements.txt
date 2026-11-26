@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+mysql-connector-python
+pymongo
+python-dotenv
+scikit-learn
+numpy
+faker
+pydantic
